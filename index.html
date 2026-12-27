@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurante de Teste | Restaurante</title>
+  <style>
+    :root {
+      --fundo: #ffffff;
+      --texto: #1f2a24;
+      --verde: #8b1e2d;
+      --amarelo: #f2b426;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, Arial, sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.5; }
+    section, header, footer { padding: 32px 20px; }
+    .conteudo { max-width: 620px; margin: 0 auto; }
+
+    header { background: var(--verde); color: #fff; }
+    h1 { font-family: Georgia, serif; font-size: 2.6rem; line-height: 1.1; margin-bottom: 12px; }
+    h2 { font-family: Georgia, serif; color: var(--verde); margin-bottom: 16px; }
+    .botao { display: inline-block; margin-top: 20px; padding: 14px 22px; background: var(--amarelo);
+             color: #1f2a24; font-weight: bold; text-decoration: none; border-radius: 6px; }
+
+    ul { list-style: none; }
+    li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px dashed #9aa79f; }
+    li strong { white-space: nowrap; }
+
+    footer { background: #eef3f0; }
+    img { display: block; width: 100%; height: 220px; object-fit: cover; border-radius: 8px; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="conteudo">
+      <img src="prato.jpg" alt="Prato do restaurante">
+      <h1>Restaurante de Teste</h1>
+      <p>Comida angolana feita no dia, para comer aqui ou levar.</p>
+      <a class="botao" href="https://wa.me/244900000000?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido">Pedir pelo WhatsApp</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="conteudo">
+      <h2>Menu</h2>
+      <ul>
+        <li><span>Arroz de Caril</span> <strong>12.000 Kz</strong></li>
+        <li><span>Arroz de Camarão</span> <strong>8.000 Kz</strong></li>
+        <li><span>Arroz de Marisco</span> <strong>14.500 Kz</strong></li>
+        <li><span>Arroz de Pato</span> <strong>6.000 Kz</strong></li>
+      </ul>
+    </div>
+  </section>
+
+<section>
+  <div class="conteudo">
+    <h2>Entregas</h2>
+    <p>Entregamos em Luanda</p>
+    <p>Taxa de entrega: 5.000 Kz</p>
+  </div>
+</section>
+
+  <footer>
+    <div class="conteudo">
+      <h2>Onde estamos</h2>
+      <p>Rua Exemplo, n.º 10, Luanda</p>
+      <p>Segunda a sábado, das 11h às 21h</p>
+    </div>
+  </footer>
+
+  
+
+</body>
+</html>
